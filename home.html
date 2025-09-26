@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+</head>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        background-color: rgb(45, 31, 64);
+    }
+
+    .my {
+        background-color: rgb(128, 84, 202);
+        color: white;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 10px;
+    }
+
+    .box {
+        width: 200px;
+        height: 50px;
+        padding: 10px 10px 10px 30px;
+        text-align: center;
+        border: 2px solid black;
+          color: white;
+    }
+
+    .container {
+        display: grid;
+        column-gap: 300px;
+        row-gap: 40px;
+        grid-template-columns: 100px 100px 100px 100px 100px;
+        grid-template-rows: auto auto auto;
+
+        /*background-color: rgb(255, 128, 0);*/
+    }
+
+    .container>div {
+        background-color: rgb(0, 128, 255);
+        text-align: center;
+        border-radius: 10px;
+        border-color: blueviolet;
+
+    }
+
+    .container1 {
+        display: grid;
+        column-gap: 20px;
+        text-align: center;
+        row-gap: 100px;
+        grid-template-columns: auto auto auto;
+        /* 1st auto for height 2ndwidth 3rdlength*/
+        grid-template-rows: auto auto auto;
+
+        margin: 20px;
+        border-radius: 10px;
+    }
+
+    .container1>div {
+        background-color: rgb(102, 150, 198);
+        text-align: center;
+        padding: 20px 10px 30px 40px;
+        border-radius: 10px;
+
+
+         grid-column-start:;
+        grid-column-end:; 
+    }
+    .h1 {
+        background-color: rgb(128, 84, 202);
+        color: white;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 10px;
+    }
+</style>
+
+<body>
+    <div>
+        <h1 class="h1" align="center"> Welcome to my website</h1>
+        <div bgcolor="white" align="right">
+            <button>Home</button>
+            <button>About Me</button>
+            <button>Projects</button>
+            <button>Contact</button>
+        </div><br><br><br><br>
+
+        <div class="my" align="center" bgcolor="purple">
+
+            <b>
+                <h1>Hi, I'm Meet Prajapati</h1>
+            </b><br>
+            <h3>Full Stack Developer</h3><br>
+            <p>I creating amzing web experience with morden technologies.<br>Passionate about clean
+                code,user experience, and bring ideas to life through innovative web solution.
+            </p>
+            <button>View My Work</button>
+            <button>About Me</button>
+        </div><br><br><br><br><br><br>
+        <div class="container">
+            <div class="box" align="center">5+ <br>Year Experiance </div>
+            <div class="box" align="center"> 50+ <br>Happy Clients</div>
+            <div class="box" align="center">100+ <br>Project Completed</div>
+            <div class="box" align="center">10+ <br>awards won </div>
+        </div><br><br><br><br><br><br><br><br><br><br><br><br>
+        <div class="h1" bgcolor="purple">
+            <h1 align="center">WHAT I DO</h1>
+        </div>
+    </div><br><br><br>
+    <div class="container1">
+        <div class="box" align="center">FRONT-END DEVELOPMENT</div>
+        <div class="box" align="center">BACK-END DEVELOPMENT</div>
+        <div class="box" align="center">MOBILE APPLICATION</div>
+        <div class="box" align="center"> CLOUD SOLUTION </div>
+    </div>
+
+    </div>
+</body>
+
+</html>
+
+<!-- <img src="C:\Users\parth\Downloads\WhatsApp Image 2025-09-20 at 6.38.19 PM.jpeg">
+     <p align="right">
+        Hello, I’m Meet Prajapati.
+I am a BCA 2nd-year student with a keen interest in technology, programming, and web development.<br>
+I enjoy learning new concepts, solving problems, and working on projects that sharpen my technical skills.<br>
+My areas of interest include Java, databases, and web technologies, and I am continuously expanding my knowledge in these fields.<br>
+I aspire to grow into a skilled software developer and contribute to impactful projects in the IT industry.<br>
+This portfolio highlights my skills, projects, and academic journey as I progress in the world of computer applications.<br>
+     </p>   -->
